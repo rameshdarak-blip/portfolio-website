@@ -1,8 +1,18 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
+});
+
+const sourceSerif = Source_Serif_4({
+  subsets: ["latin"],
+  variable: "--font-source-serif",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "Ramesh Darak — Program Manager",
@@ -16,8 +26,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} bg-slate-50 text-slate-900 antialiased`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${sourceSerif.variable} scroll-smooth`}
+    >
+      <body className="font-sans bg-[#f4f7f8] text-[#0f1f2b] antialiased selection:bg-[#0f766e]/20 selection:text-[#0f1f2b]">
         {children}
       </body>
     </html>

@@ -1,62 +1,57 @@
 export default function Home() {
   const skills = [
-    { name: "Project Management", color: "bg-sky-100 text-sky-800 border-sky-200" },
-    { name: "Programme Delivery", color: "bg-indigo-100 text-indigo-800 border-indigo-200" },
-    { name: "IT Outsourcing", color: "bg-violet-100 text-violet-800 border-violet-200" },
-    { name: "Transformation", color: "bg-emerald-100 text-emerald-800 border-emerald-200" },
-    { name: "Client Relationship Management", color: "bg-amber-100 text-amber-800 border-amber-200" },
-    { name: "Account Management", color: "bg-rose-100 text-rose-800 border-rose-200" },
-    { name: "Delivery Management", color: "bg-cyan-100 text-cyan-800 border-cyan-200" },
-    { name: "Big Data Hadoop", color: "bg-teal-100 text-teal-800 border-teal-200" },
-    { name: "J2EE", color: "bg-blue-100 text-blue-800 border-blue-200" },
-    { name: "Test Management", color: "bg-purple-100 text-purple-800 border-purple-200" },
-    { name: "Business Analysis", color: "bg-fuchsia-100 text-fuchsia-800 border-fuchsia-200" },
-    { name: "UAT Coordination", color: "bg-orange-100 text-orange-800 border-orange-200" },
+    "Project Management",
+    "Programme Delivery",
+    "IT Outsourcing",
+    "Transformation",
+    "Client Relationship Management",
+    "Account Management",
+    "Delivery Management",
+    "Big Data Hadoop",
+    "J2EE",
+    "Test Management",
+    "Business Analysis",
+    "UAT Coordination",
   ];
 
   const featuredWork = [
     {
+      number: "01",
       title: "Communication Surveillance Platform",
       client: "Deutsche Bank",
       period: "Jul 2016 – Present",
-      accent: "from-sky-500 to-indigo-600",
-      badge: "bg-sky-100 text-sky-800",
       summary:
         "Delivered three projects as part of the implementation of a new communication surveillance platform on Big Data Hadoop.",
     },
     {
+      number: "02",
       title: "IT Landscape & Support Definition",
       client: "Lehman Brothers (in Administration)",
       period: "Jan 2009 – Jun 2010",
-      accent: "from-violet-500 to-purple-600",
-      badge: "bg-violet-100 text-violet-800",
       summary:
         "Analysed the IT landscape and defined IT support for fixed income, risk, and finance applications.",
     },
     {
+      number: "03",
       title: "J2EE Solution with Chordiant Decision",
       client: "Lloyds Banking Group",
       period: "Jul 2008 – Dec 2008",
-      accent: "from-emerald-500 to-teal-600",
-      badge: "bg-emerald-100 text-emerald-800",
       summary:
         "Delivered a J2EE-based solution under aggressive timelines using Chordiant Decision.",
     },
     {
+      number: "04",
       title: "End-to-End Offshore Re-engineering Program",
       client: "ING CHILE",
       period: "Feb 2005 – Jun 2008",
-      accent: "from-amber-500 to-orange-600",
-      badge: "bg-amber-100 text-amber-800",
       summary:
         "Overall responsible for end-to-end delivery of a large re-engineering program from offshore.",
     },
     {
+      number: "05",
       title: "Clearing & Settlements Subsystems",
       client: "Morgan Stanley",
       period: "Nov 2002 – Jan 2005",
-      accent: "from-rose-500 to-pink-600",
-      badge: "bg-rose-100 text-rose-800",
       summary:
         "Led development and maintenance of Clearing and Settlements subsystems in New York.",
     },
@@ -140,215 +135,280 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen flex flex-col bg-gradient-to-b from-indigo-50/70 via-slate-50 to-sky-50/70">
+    <div className="min-h-screen flex flex-col bg-[#f4f7f8] text-[#0f1f2b]">
       {/* Navigation */}
-      <nav className="sticky top-0 z-20 bg-white/85 backdrop-blur-md border-b border-indigo-100 shadow-sm">
-        <div className="max-w-4xl mx-auto px-5 h-14 flex items-center justify-between">
+      <nav className="sticky top-0 z-20 bg-[#0f1f2b]/95 backdrop-blur-md border-b border-white/10">
+        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <a
             href="#"
-            className="font-bold text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-sky-600 tracking-tight text-lg"
+            className="font-serif text-lg font-medium tracking-tight text-white"
           >
             Ramesh Darak
           </a>
-          <div className="flex items-center gap-5 text-sm font-medium text-slate-600">
-            <a href="#about" className="hover:text-indigo-600 transition-colors">
+          <div className="flex items-center gap-5 sm:gap-7 text-[13px] font-medium text-slate-300">
+            <a href="#about" className="hover:text-teal-300 transition-colors">
               About
             </a>
-            <a href="#experience" className="hover:text-indigo-600 transition-colors">
-              Experience
-            </a>
-            <a href="#skills" className="hover:text-indigo-600 transition-colors">
-              Skills
-            </a>
-            <a href="#projects" className="hover:text-indigo-600 transition-colors hidden sm:inline">
+            <a href="#projects" className="hover:text-teal-300 transition-colors hidden sm:inline">
               Projects
             </a>
-            <a href="#contact" className="hover:text-indigo-600 transition-colors">
+            <a href="#experience" className="hover:text-teal-300 transition-colors">
+              Experience
+            </a>
+            <a href="#contact" className="hover:text-teal-300 transition-colors">
               Contact
             </a>
           </div>
         </div>
       </nav>
 
-      {/* 1. Intro Section */}
-      <header className="relative overflow-hidden bg-gradient-to-br from-indigo-900 via-violet-800 to-sky-700 text-white">
-        <div className="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-sky-400/20 blur-3xl pointer-events-none" />
-        <div className="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-fuchsia-400/20 blur-3xl pointer-events-none" />
-        <div className="relative max-w-4xl mx-auto px-5 py-16 sm:py-24">
-          <span className="inline-block px-3.5 py-1 rounded-full bg-white/15 text-sky-200 text-xs font-semibold tracking-wider uppercase mb-4 backdrop-blur-sm">
-            London, England, United Kingdom
-          </span>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight mb-3">
-            Ramesh Darak
-          </h1>
-          <p className="text-xl text-indigo-100 mb-8 max-w-2xl leading-relaxed">
-            Program Manager at <span className="text-white font-semibold">Deutsche Bank</span> · 28+
-            years in IT, Programme Delivery &amp; Financial Services
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <a
-              href="https://www.linkedin.com/in/ramesh-darak-4533791"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-400 to-cyan-400 hover:from-sky-300 hover:to-cyan-300 text-slate-950 font-semibold text-sm shadow-lg shadow-sky-900/30 transition-all"
-            >
-              LinkedIn Profile
-            </a>
-            <a
-              href="https://github.com/rameshdarak-blip"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm backdrop-blur-sm transition-all"
-            >
-              GitHub
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center px-5 py-2.5 rounded-xl border border-white/30 hover:bg-white/15 text-white font-semibold text-sm transition-all"
-            >
-              Contact
-            </a>
+      {/* 1. Split Hero Section */}
+      <header className="relative overflow-hidden bg-gradient-to-br from-[#0f1f2b] via-[#10303b] to-[#115e59] text-white">
+        <div className="absolute -top-28 -right-28 w-96 h-96 rounded-full bg-teal-400/15 blur-3xl pointer-events-none" />
+        <div className="relative max-w-6xl mx-auto px-6 py-16 sm:py-24 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="lg:col-span-7">
+            <p className="inline-flex items-center gap-2 text-xs font-medium tracking-[0.16em] uppercase text-teal-300 mb-5">
+              <span className="w-1.5 h-1.5 rounded-full bg-teal-300" />
+              London, England, United Kingdom
+            </p>
+            <h1 className="font-serif text-4xl sm:text-6xl font-medium tracking-tight text-white leading-[1.08] mb-4">
+              Ramesh Darak
+            </h1>
+            <p className="text-lg sm:text-xl text-slate-200 leading-relaxed max-w-xl mb-8">
+              Program Manager at{" "}
+              <span className="text-white font-semibold">Deutsche Bank</span> · 28+
+              years in IT, Programme Delivery &amp; Financial Services
+            </p>
+            <div className="flex flex-wrap items-center gap-3">
+              <a
+                href="https://www.linkedin.com/in/ramesh-darak-4533791"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 rounded-lg bg-teal-400 hover:bg-teal-300 text-[#0f1f2b] font-semibold text-sm transition-colors duration-200"
+              >
+                LinkedIn Profile
+              </a>
+              <a
+                href="https://github.com/rameshdarak-blip"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center px-5 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/20 font-medium text-sm transition-colors duration-200"
+              >
+                GitHub
+              </a>
+              <a
+                href="#contact"
+                className="inline-flex items-center px-3 py-2.5 text-slate-300 hover:text-white font-medium text-sm transition-colors duration-200"
+              >
+                Contact <span aria-hidden="true" className="ml-1.5">→</span>
+              </a>
+            </div>
+          </div>
+
+          {/* At a Glance Card */}
+          <div className="lg:col-span-5">
+            <div className="rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 p-6 sm:p-7 grid grid-cols-2 gap-6">
+              <div>
+                <p className="font-serif text-3xl sm:text-4xl font-medium text-white tabular-nums">
+                  28+
+                </p>
+                <p className="text-xs text-slate-300 mt-1">
+                  Years in the IT industry
+                </p>
+              </div>
+              <div>
+                <p className="font-serif text-3xl sm:text-4xl font-medium text-teal-300 tabular-nums">
+                  10+
+                </p>
+                <p className="text-xs text-slate-300 mt-1">
+                  Years at Deutsche Bank
+                </p>
+              </div>
+              <div>
+                <p className="font-serif text-3xl sm:text-4xl font-medium text-white tabular-nums">
+                  20+
+                </p>
+                <p className="text-xs text-slate-300 mt-1">
+                  Years at TCS (11 roles)
+                </p>
+              </div>
+              <div>
+                <p className="font-serif text-3xl sm:text-4xl font-medium text-teal-300 tabular-nums">
+                  4
+                </p>
+                <p className="text-xs text-slate-300 mt-1">
+                  Countries (UK, CH, US, IN)
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </header>
 
-      <main className="max-w-4xl mx-auto px-5 py-10 space-y-8 flex-1 w-full">
-        {/* 2. About Me */}
-        <section
-          id="about"
-          className="bg-white rounded-2xl border border-indigo-100 p-6 sm:p-8 shadow-md shadow-indigo-950/5 border-t-4 border-t-indigo-500"
-        >
-          <h2 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-indigo-500" />
-            About Me
-          </h2>
-          <p className="text-slate-700 leading-relaxed">
-            I have 28+ years of professional experience in the IT industry, covering the complete
-            lifecycle from business development to programme deliveries. I have worked both as an
-            individual contributor and as a team leader, with deep experience in Project
-            Management, IT Outsourcing, Transformation, Client Relationship Management, and Account
-            Management across global banking and financial services clients.
-          </p>
-        </section>
-
-        {/* 3. Work Experience */}
-        <section
-          id="experience"
-          className="bg-white rounded-2xl border border-sky-100 p-6 sm:p-8 shadow-md shadow-sky-950/5 border-t-4 border-t-sky-500"
-        >
-          <h2 className="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-sky-500" />
-            Work Experience
-          </h2>
-
-          {/* Deutsche Bank */}
-          <div className="mb-8 rounded-xl bg-gradient-to-r from-sky-50 to-indigo-50/60 p-5 border border-sky-100">
-            <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
-              <h3 className="text-lg font-bold text-slate-900">Deutsche Bank</h3>
-              <span className="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-semibold">
-                Jul 2016 – Present · 10 yrs 6 mos
-              </span>
-            </div>
-            <div className="pl-4 border-l-2 border-sky-500">
-              <p className="font-semibold text-slate-900">Program Manager (Contract)</p>
-              <p className="text-sm text-slate-500 mb-1.5">London Area, United Kingdom</p>
-              <p className="text-slate-700 text-sm leading-relaxed">
-                Delivered three projects as part of the implementation of a new communication
-                surveillance platform on Big Data Hadoop.
-              </p>
-            </div>
+      <main className="max-w-6xl mx-auto px-6 py-14 sm:py-20 space-y-16 flex-1 w-full">
+        {/* 2 & 3. About Me + Skills Side-by-Side */}
+        <section id="about" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200/80 p-7 sm:p-8 shadow-sm">
+            <h2 className="text-xs font-semibold tracking-[0.16em] uppercase text-[#0f766e] mb-4">
+              About Me
+            </h2>
+            <p className="text-[16px] sm:text-[17px] text-slate-700 leading-[1.75]">
+              I have 28+ years of professional experience in the IT industry, covering the complete
+              lifecycle from business development to programme deliveries. I have worked both as an
+              individual contributor and as a team leader, with deep experience in Project
+              Management, IT Outsourcing, Transformation, Client Relationship Management, and Account
+              Management across global banking and financial services clients.
+            </p>
           </div>
 
-          {/* Tata Consultancy Services */}
-          <div className="pt-4">
-            <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
-              <h3 className="text-lg font-bold text-slate-900">Tata Consultancy Services</h3>
-              <span className="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-semibold">
-                20 yrs 1 mo
-              </span>
-            </div>
-            <div className="pl-4 border-l-2 border-indigo-200 space-y-5">
-              {tcsRoles.map((item) => (
-                <div key={`${item.role}-${item.period}`} className="relative">
-                  <span className="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-indigo-400 ring-4 ring-white" />
-                  <p className="font-semibold text-slate-900">{item.role}</p>
-                  <p className="text-xs sm:text-sm text-indigo-700/80 font-medium mb-1">
-                    {item.period} · {item.location}
-                  </p>
-                  <p className="text-slate-700 text-sm leading-relaxed">{item.detail}</p>
-                </div>
+          <div
+            id="skills"
+            className="lg:col-span-5 bg-white rounded-2xl border border-slate-200/80 p-7 sm:p-8 shadow-sm"
+          >
+            <h2 className="text-xs font-semibold tracking-[0.16em] uppercase text-[#0f766e] mb-4">
+              Core Skills
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              {skills.map((skill) => (
+                <span
+                  key={skill}
+                  className="px-3 py-1.5 rounded-lg bg-[#f0fdfa] text-[#115e59] text-xs sm:text-[13px] font-medium border border-[#99f6e4]/80"
+                >
+                  {skill}
+                </span>
               ))}
             </div>
           </div>
         </section>
 
-        {/* 4. Skills */}
-        <section
-          id="skills"
-          className="bg-white rounded-2xl border border-violet-100 p-6 sm:p-8 shadow-md shadow-violet-950/5 border-t-4 border-t-violet-500"
-        >
-          <h2 className="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-violet-500" />
-            Skills
-          </h2>
-          <div className="flex flex-wrap gap-2.5">
-            {skills.map((skill) => (
-              <span
-                key={skill.name}
-                className={`px-3.5 py-1.5 rounded-full text-sm font-semibold border ${skill.color}`}
+        {/* 4. Featured Work & Programmes (3-Column Grid) */}
+        <section id="projects">
+          <div className="flex items-end justify-between gap-4 mb-6">
+            <div>
+              <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#0f766e] mb-1.5">
+                Highlights
+              </p>
+              <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#0f1f2b]">
+                Featured Work &amp; Programmes
+              </h2>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {featuredWork.map((project) => (
+              <article
+                key={project.title}
+                className="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:border-[#0f766e]/40 hover:shadow-md transition-all duration-200 flex flex-col"
               >
-                {skill.name}
-              </span>
+                <div className="flex items-center justify-between mb-4">
+                  <span className="font-serif text-2xl font-medium text-[#0f766e]/40 tabular-nums">
+                    {project.number}
+                  </span>
+                  <span className="text-[11px] font-medium text-slate-500 tabular-nums">
+                    {project.period}
+                  </span>
+                </div>
+                <p className="text-xs font-semibold text-[#0f766e] mb-1.5">
+                  {project.client}
+                </p>
+                <h3 className="font-serif text-lg font-medium text-[#0f1f2b] leading-snug mb-2">
+                  {project.title}
+                </h3>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {project.summary}
+                </p>
+              </article>
             ))}
           </div>
         </section>
 
-        {/* 5. Projects or Featured Work */}
-        <section
-          id="projects"
-          className="bg-white rounded-2xl border border-emerald-100 p-6 sm:p-8 shadow-md shadow-emerald-950/5 border-t-4 border-t-emerald-500"
-        >
-          <h2 className="text-xl font-bold text-slate-900 mb-5 flex items-center gap-2.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-            Featured Work &amp; Programmes
-          </h2>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {featuredWork.map((project) => (
+        {/* 5. Work Experience (Featured Card + 2-Column Grid) */}
+        <section id="experience">
+          <div className="mb-6">
+            <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#0f766e] mb-1.5">
+              Career History
+            </p>
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium text-[#0f1f2b]">
+              Work Experience
+            </h2>
+          </div>
+
+          {/* Deutsche Bank Featured Card */}
+          <div className="rounded-2xl bg-[#0f1f2b] text-white p-7 sm:p-8 mb-8 shadow-sm">
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
+              <div className="flex items-center gap-3">
+                <h3 className="font-serif text-2xl font-medium">Deutsche Bank</h3>
+                <span className="px-2.5 py-0.5 rounded-full bg-teal-400/20 text-teal-300 text-xs font-medium">
+                  Current
+                </span>
+              </div>
+              <span className="text-sm text-slate-300 tabular-nums">
+                Jul 2016 – Present · 10 yrs 6 mos
+              </span>
+            </div>
+            <p className="font-medium text-teal-300 text-sm mb-1">
+              Program Manager (Contract) · London Area, United Kingdom
+            </p>
+            <p className="text-slate-200 text-[15px] leading-relaxed max-w-3xl">
+              Delivered three projects as part of the implementation of a new communication
+              surveillance platform on Big Data Hadoop.
+            </p>
+          </div>
+
+          {/* Tata Consultancy Services Grid */}
+          <div className="flex flex-wrap items-baseline justify-between gap-2 mb-5">
+            <h3 className="font-serif text-xl sm:text-2xl font-medium text-[#0f1f2b]">
+              Tata Consultancy Services
+            </h3>
+            <span className="text-sm font-medium text-[#0f766e] tabular-nums">
+              20 yrs 1 mo total
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {tcsRoles.map((item) => (
               <div
-                key={project.title}
-                className="rounded-xl border border-slate-200 overflow-hidden bg-white shadow-sm hover:shadow-md transition-shadow"
+                key={`${item.role}-${item.period}`}
+                className="bg-white rounded-xl border border-slate-200/80 p-5 hover:border-[#0f766e]/35 transition-colors"
               >
-                <div className={`h-1.5 bg-gradient-to-r ${project.accent}`} />
-                <div className="p-4">
-                  <span
-                    className={`inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold mb-2 ${project.badge}`}
-                  >
-                    {project.client} · {project.period}
-                  </span>
-                  <h3 className="font-bold text-slate-900 mb-1.5">{project.title}</h3>
-                  <p className="text-sm text-slate-700 leading-relaxed">{project.summary}</p>
+                <div className="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+                  <p className="font-semibold text-[#0f1f2b] text-[15px]">
+                    {item.role}
+                  </p>
+                  <p className="text-xs text-[#0f766e] font-medium tabular-nums">
+                    {item.period}
+                  </p>
                 </div>
+                <p className="text-xs text-slate-500 mb-2">{item.location}</p>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {item.detail}
+                </p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* 6. Contact Section */}
+        {/* 6. Contact Banner */}
         <section
           id="contact"
-          className="rounded-2xl bg-gradient-to-r from-indigo-700 via-violet-700 to-sky-700 p-6 sm:p-8 text-white shadow-lg"
+          className="rounded-2xl bg-gradient-to-r from-[#0f1f2b] to-[#115e59] text-white p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6 shadow-md"
         >
-          <h2 className="text-xl font-bold mb-2">Let&apos;s Connect</h2>
-          <p className="text-indigo-100 mb-6">
-            Based in London, United Kingdom. You can connect with me on LinkedIn or view my GitHub
-            profile using the links below.
-          </p>
-          <div className="flex flex-wrap gap-3">
+          <div className="max-w-xl">
+            <p className="text-xs font-semibold tracking-[0.16em] uppercase text-teal-300 mb-2">
+              Contact
+            </p>
+            <h2 className="font-serif text-2xl sm:text-3xl font-medium mb-2">
+              Let&apos;s Connect
+            </h2>
+            <p className="text-slate-200 text-sm sm:text-base leading-relaxed">
+              Based in London, United Kingdom. You can connect with me on LinkedIn or view my
+              GitHub profile using the links below.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3 shrink-0">
             <a
               href="https://www.linkedin.com/in/ramesh-darak-4533791"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center px-5 py-2.5 rounded-xl bg-white text-indigo-900 hover:bg-indigo-50 font-semibold text-sm shadow transition-colors"
+              className="inline-flex items-center px-5 py-2.5 rounded-lg bg-teal-400 hover:bg-teal-300 text-[#0f1f2b] font-semibold text-sm transition-colors"
             >
               Connect on LinkedIn
             </a>
@@ -356,7 +416,7 @@ export default function Home() {
               href="https://github.com/rameshdarak-blip"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center px-5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm backdrop-blur-sm transition-colors"
+              className="inline-flex items-center px-5 py-2.5 rounded-lg bg-white/10 hover:bg-white/20 text-white border border-white/20 font-medium text-sm transition-colors"
             >
               View GitHub
             </a>
@@ -364,15 +424,15 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="border-t border-indigo-100 bg-white py-6 text-center text-sm text-slate-500">
-        <div className="max-w-4xl mx-auto px-5 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <footer className="border-t border-slate-200 bg-white">
+        <div className="max-w-6xl mx-auto px-6 py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500">
           <span>Ramesh Darak · London, UK</span>
-          <div className="flex gap-4 font-medium">
+          <div className="flex items-center gap-6 font-medium">
             <a
               href="https://www.linkedin.com/in/ramesh-darak-4533791"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-indigo-600 hover:underline"
+              className="text-[#0f766e] hover:underline"
             >
               LinkedIn
             </a>
@@ -380,7 +440,7 @@ export default function Home() {
               href="https://github.com/rameshdarak-blip"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sky-600 hover:underline"
+              className="text-[#0f1f2b] hover:underline"
             >
               GitHub
             </a>
